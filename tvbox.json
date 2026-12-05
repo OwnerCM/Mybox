@@ -5,7 +5,7 @@
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "sites": [
     {
-      "name": "🔥┃豆瓣┃推荐(20261205)",
+      "name": "🔥┃豆瓣┃推荐(20261206)",
       "key": "Douban",
       "type": 3,
       "api": "csp_DoubanAmns",
@@ -555,7 +555,7 @@
         "host": "",
         "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
         "version": "3.0.0.7",
-        "decrypt": "0"
+        "decrypt": "1"
       },
       "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261205/R4Zy/0X0/12051113.png;md5;1e968489b9ec3fe32f68dcabf95581bb"
     },
@@ -618,7 +618,7 @@
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
         "version": "1.0.0.3",
-        "decrypt": "0"
+        "decrypt": "1"
       },
       "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261205/R4Zy/0X0/12051113.png;md5;1e968489b9ec3fe32f68dcabf95581bb"
     },
@@ -651,20 +651,6 @@
         "dataIv": "oW5UxZ5kWVr1DI69",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
-      },
-      "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261205/R4Zy/0X0/12051113.png;md5;1e968489b9ec3fe32f68dcabf95581bb"
-    },
-    {
-      "key": "王子",
-      "name": "王子 • APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "https://app.95112475.xyz",
-        "dataKey": "5a9w6x58dsq6z3a6",
-        "dataIv": "5a9w6x58dsq6z3a6"
       },
       "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261205/R4Zy/0X0/12051113.png;md5;1e968489b9ec3fe32f68dcabf95581bb"
     },
