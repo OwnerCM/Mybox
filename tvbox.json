@@ -430,7 +430,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "天鹅",
@@ -440,7 +440,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "咕噜",
@@ -450,25 +450,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
-    },
-    {
-      "key": "布布",
-      "name": "布布 • APP",
-      "type": 3,
-      "api": "csp_YunDuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "https://323433ssdfd.top",
-        "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-        "aid": "com.web.player",
-        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-        "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-        "sign": "ddtvf65f3a83d6d9ad6f"
-      },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "韩圈",
@@ -478,7 +460,25 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+    },
+    {
+      "key": "多多",
+      "name": "多多 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "https://dduotv.com",
+        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+        "dev": "com.web.player",
+        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "web-sign": "ddtvf65f3a83d8d9ad6f"
+      },
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "剧圈99",
@@ -493,7 +493,7 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "半日99",
@@ -508,7 +508,7 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "天堂",
@@ -529,7 +529,7 @@
         "version": "3.0.0.7",
         "decrypt": "1"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "橘汁",
@@ -550,7 +550,7 @@
         "version": "3.0.7.0",
         "decrypt": "1"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "华谊",
@@ -571,7 +571,7 @@
         "version": "6.0.0.1",
         "decrypt": "0"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "苹果",
@@ -592,7 +592,7 @@
         "version": "1.0.0.3",
         "decrypt": "1"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "蓝鹰",
@@ -608,7 +608,7 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "蓝鸟",
@@ -624,7 +624,7 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "茉莉Get",
@@ -639,28 +639,28 @@
         "dataIv": "88689667dce61725",
         "ua": "ExoPlayerLib/2.18.1"
       },
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "看剧",
       "name": "看剧 • 影视",
       "type": 3,
       "api": "csp_KanJuAI",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "懂片",
       "name": "懂片 • 影视",
       "type": 3,
       "api": "csp_DongPian",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "星辰影视",
       "name": "星辰 • 影视",
       "type": 3,
       "api": "csp_XingChen",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "旺旺影视",
@@ -668,14 +668,14 @@
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "独播影视",
       "name": "独播 • 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "厂长影视",
@@ -686,7 +686,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "金牌影视",
@@ -694,7 +694,7 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "1905",
@@ -704,7 +704,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "name": "🐱┃嗷嗚┃动漫",
@@ -847,7 +847,7 @@
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "河马短剧",
@@ -855,7 +855,7 @@
       "type": 3,
       "api": "csp_ShortHema",
       "genre": "shortdrama",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "好看短剧",
@@ -863,7 +863,7 @@
       "type": 3,
       "api": "csp_ShortHaokan",
       "genre": "shortdrama",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "星芽短剧",
@@ -871,7 +871,7 @@
       "type": 3,
       "api": "csp_ShortXingya",
       "genre": "shortdrama",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     },
     {
       "key": "果果短剧",
@@ -885,7 +885,7 @@
         "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
       },
       "genre": "shortdrama",
-      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261221/yHBu/0X0/12211447.png;md5;137c889689f94023965c21eced36fb80"
+      "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/RYg2/0X0/12220956.png;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
     }
   ],
   "lives": [
